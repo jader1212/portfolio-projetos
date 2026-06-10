@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: portfolio-projetos
+  datasource:
+    url: jdbc:postgresql://localhost:5432/portfolio_projetos
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+app:
+  security:
+    usuario: admin
+    senha: admin123
